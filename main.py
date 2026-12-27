@@ -1,9 +1,12 @@
-"""Router excuse at 99 percent: bureaucratic policy, reboot, form that needs the download itself."""
+"""Wi-Fi Drops at 99 Percent: The Router's Funniest One-Line Excuse: one line.
+
+Push v2 after 564/1,629: v1 bureaucratic-form paradox was clever but cold. Router-as-judge angle is warmer and the filename gag lands instantly.
+"""
 
 import os
 
-TEXT = '99% delivered; per department policy the final 1% requires a reboot, two blinking lights, and a form you can only download online.'
-# gate: router voice at 99%, no stock bill/microwave/sorry, paradox punch at end; verified locally 130/180
+TEXT = 'At 99% I saw the whole file, including that filename — the last 1% is just me deciding whether you deserve it.'
+# gate: one line, verified locally 110/180 chars
 
 
 def main() -> None:
