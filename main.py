@@ -1,12 +1,9 @@
-"""Wi-Fi Drops at 99 Percent: The Router's Funniest One-Line Excuse: one line.
-
-Push v2 after 564/1,629: v1 bureaucratic-form paradox was clever but cold. Router-as-judge angle is warmer and the filename gag lands instantly.
-"""
+"""Push v3 after 369/1,861 (v2 up from 564): filename-judge kept in spirit, Wi-Fi name gag warmer and instant."""
 
 import os
 
-TEXT = 'At 99% I saw the whole file, including that filename — the last 1% is just me deciding whether you deserve it.'
-# gate: one line, verified locally 110/180 chars
+TEXT = "At 99% I remembered you once named me 'Pretty Fly for a Wi-Fi' — the last 1% is me deciding if we're still friends."
+# gate: one line, verified locally 115/180 chars
 
 
 def main() -> None:
